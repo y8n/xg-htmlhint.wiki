@@ -1,5 +1,5 @@
 ### 默认标准
-- doctype-first
+- [doctype-first](https://github.com/yangjiyuan/xg-htmlhint/wiki/Doctype-first)
 - title-required
 - tagname-lowercase
 - tag-pair
