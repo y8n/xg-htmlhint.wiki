@@ -1,4 +1,3 @@
-# Rules  | 规则详解
 ### 默认标准
 - doctype-first
 - title-required
