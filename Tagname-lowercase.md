@@ -1,4 +1,4 @@
-Rule ID:`Tagname-lowercase`  
+Rule ID:`tagname-lowercase`  
   
 Description: tag's name must be lowercase 
   
