@@ -1,6 +1,6 @@
 Rule ID:`title-tag-require`  
   
-Description:如果有`<head>`标签的话，`<head>`中必须有`<title>`标签  
+Description: if there is a `<head>` tag,`<title>`tag is required in `<head>` 
   
 Level:error  
   
