@@ -1,7 +1,7 @@
 ### Default Rules
 - [doctype-first](https://github.com/yangjiyuan/xg-htmlhint/wiki/Doctype-first)
 - [title-tag-require](https://github.com/yangjiyuan/xg-htmlhint/wiki/Title-tag-require)
-- tagname-lowercase
+- [tagname-lowercase](https://github.com/yangjiyuan/xg-htmlhint/wiki/Tagname-lowercase)
 - tag-pair
 - attr-lowercase
 - attr-value-double-quotes
