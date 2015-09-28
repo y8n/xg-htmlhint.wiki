@@ -4,7 +4,7 @@
 - [tagname-lowercase](https://github.com/yangjiyuan/xg-htmlhint/wiki/Tagname-lowercase)
 - [tag-pair](https://github.com/yangjiyuan/xg-htmlhint/wiki/Tag-pair)
 - [attr-lowercase](https://github.com/yangjiyuan/xg-htmlhint/wiki/Attr-lowercase)
-- attr-value-double-quotes
+- [attr-value-double-quotes](https://github.com/yangjiyuan/xg-htmlhint/wiki/Attr-value-double-quotes)
 - attr-no-duplication
 - spec-char-escape
 - id-unique
