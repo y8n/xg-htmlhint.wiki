@@ -1,13 +1,13 @@
 Rule ID:`doctype-first`  
   
-Description:文件必须包含`doctype`标签且必须在起始位置  
+Description:there must be a `doctype` and the tag must be first in document
   
 Level:error  
   
 The correct sample:
 ```
 <!DOCTYPE HTML><html>
-<!-- htmlhint doctype-first:false --><div></div>  //通过注释取消规则
+<!-- htmlhint doctype-first:false --><div></div>  //cancel rule by comment if code is a html fragment
 ```
   
 The wrong sample:
