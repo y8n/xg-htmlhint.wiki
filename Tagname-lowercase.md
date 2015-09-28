@@ -1,6 +1,6 @@
 Rule ID:`tagname-lowercase`  
   
-Description: tag's name must be lowercase 
+Description: tag's name must be in lowercase 
   
 Level:error  
   
