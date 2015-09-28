@@ -1,4 +1,4 @@
-Rule ID:`Tag-pair`  
+Rule ID:`tag-pair`  
   
 Description:tag must be pair unless the tag is self-close
   
