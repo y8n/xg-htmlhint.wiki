@@ -1,6 +1,6 @@
 Rule ID:`tag-pair`  
   
-Description:tag must be pair unless the tag is self-close
+Description:tag must be paired unless the tag is self-close
   
 Level:error  
   
