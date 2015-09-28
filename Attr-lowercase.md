@@ -1,6 +1,6 @@
 Rule ID:`attr-lowercase`  
   
-Description:tag's attribute must be lowercase
+Description:tag's attribute must be in lowercase
   
 Level:error  
   
