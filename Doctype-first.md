@@ -7,9 +7,10 @@ Level:error
 The correct sample:
 ```
 <!DOCTYPE HTML><html>
+<!-- htmlhint doctype-first:false --><div></div>  //通过注释取消规则
 ```
   
-The correct sample:
+The wrong sample:
 ```
 <!-- comment --><!DOCTYPE HTML><html>
 ```
