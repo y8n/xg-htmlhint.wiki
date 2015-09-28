@@ -1,6 +1,6 @@
 ### Default Rules
 - [doctype-first](https://github.com/yangjiyuan/xg-htmlhint/wiki/Doctype-first)
-- title-required
+- [title-tag-require](https://github.com/yangjiyuan/xg-htmlhint/wiki/Title-tag-require)
 - tagname-lowercase
 - tag-pair
 - attr-lowercase
