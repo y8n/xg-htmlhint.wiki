@@ -1,6 +1,6 @@
 Rule ID:`Tagname-lowercase`  
   
-Description:所有标签名小写  
+Description: tag's name must be lowercase 
   
 Level:error  
   
