@@ -1,4 +1,4 @@
-### 默认标准
+### Default Rules
 - [doctype-first](https://github.com/yangjiyuan/xg-htmlhint/wiki/Doctype-first)
 - title-required
 - tagname-lowercase
