@@ -10,4 +10,6 @@
 - id-unique
 - id-name-unique
 - tag-self-close
-- attr-value-not-empty
+- 
+### Specification
+- [attr-value-not-empty](https://github.com/yangjiyuan/xg-htmlhint/wiki/Attr-value-not-empty)
