@@ -8,7 +8,7 @@
 - [attr-no-duplication](https://github.com/yangjiyuan/xg-htmlhint/wiki/Attr-no-duplication)
 - spec-char-escape
 - [id-name-unique](https://github.com/yangjiyuan/xg-htmlhint/wiki/Id-name-unique)
-- tag-self-close
 
 ### Specification
 - [attr-value-not-empty](https://github.com/yangjiyuan/xg-htmlhint/wiki/Attr-value-not-empty)
+- [tag-self-close](https://github.com/yangjiyuan/xg-htmlhint/wiki/Tag-self-close)
