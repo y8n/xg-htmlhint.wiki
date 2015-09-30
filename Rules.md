@@ -6,7 +6,7 @@
 - [attr-lowercase](https://github.com/yangjiyuan/xg-htmlhint/wiki/Attr-lowercase)
 - [attr-value-double-quotes](https://github.com/yangjiyuan/xg-htmlhint/wiki/Attr-value-double-quotes)
 - [attr-no-duplication](https://github.com/yangjiyuan/xg-htmlhint/wiki/Attr-no-duplication)
-- spec-char-escape
+- [spec-char-escape](https://github.com/yangjiyuan/xg-htmlhint/wiki/Spec-char-escape)
 - [id-name-unique](https://github.com/yangjiyuan/xg-htmlhint/wiki/Id-name-unique)
 
 ### Specification
