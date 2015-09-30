@@ -7,8 +7,8 @@
 - [attr-value-double-quotes](https://github.com/yangjiyuan/xg-htmlhint/wiki/Attr-value-double-quotes)
 - [attr-no-duplication](https://github.com/yangjiyuan/xg-htmlhint/wiki/Attr-no-duplication)
 - spec-char-escape
-- id-unique
-- id-name-unique
+- [id-unique](https://github.com/yangjiyuan/xg-htmlhint/wiki/Id-unique)
+- [id-name-unique](https://github.com/yangjiyuan/xg-htmlhint/wiki/Id-name-unique)
 - tag-self-close
 
 ### Specification
