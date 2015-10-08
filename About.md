@@ -2,5 +2,5 @@ xg-htmlhint 是一个静态的HTML代码检查工具，可以在命令行和页�
   
 安装及使用方法：[Usage](https://github.com/yangjiyuan/xg-htmlhint/wiki/Usage)  
   
-自定义扩展规则：[Developer Guide](https://github.com/yangjiyuan/xg-htmlhint/wiki/DeveloperGuide)
+自定义扩展规则：[Developer Guide](https://github.com/yangjiyuan/xg-htmlhint/wiki/Developer-Guide)
   
