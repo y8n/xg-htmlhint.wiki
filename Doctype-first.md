@@ -1,8 +1,8 @@
 Rule ID:`doctype-first`  
   
-Description:there must be a `doctype` and the tag must be first in document
+Description:there must be a `doctype` and the tag must be first in document,and warning lowercase 'doctype'.
   
-Level:error  
+Level:error/warning  
   
 The correct sample:
 ```
@@ -13,4 +13,9 @@ The correct sample:
 The wrong sample:
 ```
 <!-- comment --><!DOCTYPE HTML><html>
+```
+
+The warning sample:
+```
+<!doctype HTML><html>
 ```
