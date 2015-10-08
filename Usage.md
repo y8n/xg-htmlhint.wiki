@@ -1,4 +1,4 @@
-You can learn how to use HTMLHint here.
+快速入门使用xg-htmlhint 
 
 ## Cli
 
