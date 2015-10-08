@@ -94,6 +94,7 @@
         }
     }
     ```
+
 ### 6. 编写测试用例  
 
    在项目根目录下的test文件夹下的rules目录下新建文件，编写测试用例。本项目使用[mocha](http://mochajs.org/)+[expect](https://github.com/Automattic/expect.js)作为代码测试框架。
