@@ -12,3 +12,4 @@
 ### Specification
 - [attr-value-not-empty](https://github.com/yangjiyuan/xg-htmlhint/wiki/Attr-value-not-empty)
 - [tag-self-close](https://github.com/yangjiyuan/xg-htmlhint/wiki/Tag-self-close)
+- [meta-charset](https://github.com/yangjiyuan/xg-htmlhint/wiki/Meta-charset)
