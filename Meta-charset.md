@@ -12,7 +12,7 @@ The correct sample:
 <head><meta http-equiv="Content-Type" content="text/html;charset=utf-8"></head>
 ```
   
-The sample is not recommend:
+The wrong sample:
 ```
 <head><meta></head>
 <head><meta http-equiv="charset" content=""></head>
