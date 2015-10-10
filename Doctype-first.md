@@ -3,6 +3,8 @@ Rule ID:`doctype-first`
 Description:there must be a `doctype` and the tag must be first in document.Warning lowercase 'doctype'.
   
 Level:error/warning  
+
+Value: true/false
   
 The correct sample:
 ```
