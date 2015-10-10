@@ -6,11 +6,13 @@ Level: warning
 
 Value: true/false
   
-The wrong sample:
+The sample is not recommend:
 ```
+<head>
 <style>
   body{
     color:#fff;
   }
 </style>
+</head>
 ```
