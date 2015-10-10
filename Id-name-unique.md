@@ -3,6 +3,8 @@ Rule ID: `id-name-unique`
 Description: id and name must be different from each other
   
 Level: error
+
+Value: true/false
   
 The correct sample:
 ```
