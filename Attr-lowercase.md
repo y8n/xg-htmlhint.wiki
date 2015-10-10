@@ -3,6 +3,8 @@ Rule ID:`attr-lowercase`
 Description:tag's attribute must be in lowercase
   
 Level:error  
+
+Value: true/false
   
 The correct sample:
 ```
