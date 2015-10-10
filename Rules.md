@@ -19,3 +19,4 @@
 - [button-type-require](https://github.com/yangjiyuan/xg-htmlhint/wiki/Button-type-require)
 - [link-rel-require](https://github.com/yangjiyuan/xg-htmlhint/wiki/Link-rel-require)
 - [style-disabled](https://github.com/yangjiyuan/xg-htmlhint/wiki/Style-disabled)
+- [img-size](https://github.com/yangjiyuan/xg-htmlhint/wiki/Img-size)
