@@ -6,12 +6,15 @@ Level: warning
 
 Value: true/false
   
-The sample:
+The sample is recommend:
 ```
 <div id="test"></div>
 ```
   
-The wrong sample:
+The sample is not recommend:
 ```
 <div id="ad-test"></div>
+<div id="ad_test"></div>
+<div id="test-ad"></div>
+<div id="test-ad"></div>
 ```
