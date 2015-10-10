@@ -3,6 +3,8 @@ Rule ID: `spec-char-escape`
 Description: do not use special characters in file
   
 Level: error
+
+Value: true/false
   
 The correct sample:
 ```
