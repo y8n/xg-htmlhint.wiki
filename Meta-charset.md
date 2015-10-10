@@ -3,6 +3,8 @@ Rule ID:`meta-charset`
 Description: There must have a meta tag in head tag and there must have a meta tag which can specify a charset.
   
 Level: error 
+
+Value: true/false
   
 The correct sample:
 ```
