@@ -2,7 +2,9 @@ Rule ID:`tagname-lowercase`
   
 Description: tag's name must be in lowercase 
   
-Level:error  
+Level:error 
+
+Value: true/false 
   
 The correct sample:
 ```
