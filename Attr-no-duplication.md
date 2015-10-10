@@ -2,7 +2,9 @@ Rule ID:`attr-no-duplication`
   
 Description:tag's attribute must be different from each other
   
-Level:error  
+Level:error 
+
+Value: true/false 
   
 The correct sample:
 ```
