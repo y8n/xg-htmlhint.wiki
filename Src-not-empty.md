@@ -3,6 +3,8 @@ Rule ID:`src-not-empty`
 Description: The src attribute of an img(script,link) must have a value.
   
 Level: error
+
+Value: true/false
   
 The correct sample:
 ```
