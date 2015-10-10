@@ -14,3 +14,4 @@
 - [tag-self-close](https://github.com/yangjiyuan/xg-htmlhint/wiki/Tag-self-close)
 - [meta-charset](https://github.com/yangjiyuan/xg-htmlhint/wiki/Meta-charset)
 - [src-not-empty](https://github.com/yangjiyuan/xg-htmlhint/wiki/Src-not-empty)
+- [id-class-value](https://github.com/yangjiyuan/xg-htmlhint/wiki/Id-class-value)
