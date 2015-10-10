@@ -16,3 +16,4 @@
 - [src-not-empty](https://github.com/yangjiyuan/xg-htmlhint/wiki/Src-not-empty)
 - [id-class-value](https://github.com/yangjiyuan/xg-htmlhint/wiki/Id-class-value)
 - [id-class-ad-disabled](https://github.com/yangjiyuan/xg-htmlhint/wiki/Id-class-ad-disabled)
+- [button-type-require](https://github.com/yangjiyuan/xg-htmlhint/wiki/Button-type-require)
