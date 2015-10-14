@@ -6,3 +6,4 @@ How to install & use xg-htmlhint.
 All about rules with xg-htmlhint.
 ## [Developer Guide](https://github.com/yangjiyuan/xg-htmlhint/wiki/Developer-Guide)  
 If you want to define your own rules,please read here.
+hello world
