@@ -102,6 +102,12 @@ messages就是检查之后的结果，数组类型，包括所有的提示、警
 ## 扩展规则集
 如果对代码规范有特殊的要求，可以自定义规则，详情见：[Developer Guide](Developer-Guide)
 
+## 工具支持
+
+ - [x] [VIM](https://github.com/yangjiyuan/xg-htmlhint/wiki/xg-htmlhint-for-VIM)
+ - [x] [WebStorm](https://github.com/yangjiyuan/xg-htmlhint/wiki/xg-htmlhint-for-VIM)
+ - [x] Sublime Text 2/3 [Baidu FE Code Style](https://github.com/yangjiyuan/xg-htmlhint/wiki/xg-htmlhint-for-VIM) [Sublime Helper](https://github.com/baidu-lbs-opn-fe/Sublime-fecsHelper)
+ 
 ## 报告错误
 
 在GitHub[新建issue](https://github.com/yangjiyuan/xg-htmlhint/issues/new)并描述问题细节。
