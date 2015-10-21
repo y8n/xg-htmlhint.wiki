@@ -99,8 +99,10 @@ messages就是检查之后的结果，数组类型，包括所有的提示、警
 
         <!-- htmlhint alt-require:false,doctype-first:true --><html><div>This is html fragment！</div></html>
 在同时存在注释规则和自定义规则的情况下，以注释规则为准，主要用来在特殊情况下设置豁免规则。
+
 ## 扩展规则集
 如果对代码规范有特殊的要求，可以自定义规则，详情见：[Developer Guide](Developer-Guide)
+
 
 ## 工具支持
 
