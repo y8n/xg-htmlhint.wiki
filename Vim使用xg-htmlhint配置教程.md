@@ -1,4 +1,3 @@
-#Vim使用xg-htmlhint配置教程  
 
 ##安装xg-htmlhint  
 
