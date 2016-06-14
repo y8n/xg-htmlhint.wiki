@@ -1,4 +1,4 @@
-Rule ID: `id-name-unique`  
+Rule ID: `id-unique`  
   
 Description: id must be different from each other
   
